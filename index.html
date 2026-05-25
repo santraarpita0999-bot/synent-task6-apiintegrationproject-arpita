@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuoteVerse</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">QuoteVerse ✨</div>
+    </header>
+
+    <!-- Main Section -->
+    <section class="hero">
+
+        <div class="content">
+
+            <h1>Welcome to Our Quote Platform</h1>
+
+            <p>
+                Discover beautiful and inspiring quotes instantly.
+                Click below and explore words that motivate, inspire,
+                and brighten your day.
+            </p>
+
+            <select id="category">
+
+                <option value="motivational">Motivational</option>
+                <option value="inspirational">Inspirational</option>
+                <option value="love">Love</option>
+                <option value="success">Success</option>
+                <option value="life">Life</option>
+                <option value="friendship">Friendship</option>
+
+            </select>
+
+            <button id="btn">Let's Generate</button>
+
+            <!-- Loader -->
+            <div id="loader" class="loader"></div>
+
+            <!-- Quote Box -->
+            <div id="quote-box" class="quote-box hidden">
+                <p id="quote"></p>
+                <h3 id="author"></h3>
+            </div>
+
+            <!-- Error -->
+            <p id="error" class="error"></p>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
